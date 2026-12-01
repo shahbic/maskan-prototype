@@ -1,5 +1,5 @@
 :HL["/maskan-prototype/_next/static/chunks/0iep3ggb0nbi1.css","style"]
-:HL["/maskan-prototype/_next/static/chunks/0cmy02b4xu_6_.css","style"]
+:HL["/maskan-prototype/_next/static/chunks/30n2mv8z7bmgx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"t8G3cZVf8IHtpkTfONOAV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"FSTtfrq-xfzIMhC8_WGvq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
